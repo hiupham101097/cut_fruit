@@ -1,0 +1,97 @@
+name: mini_game
+description: A new Flutter project.
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  audioplayers: ^5.0.0
+  cupertino_icons: ^1.0.2
+  shared_preferences: ^2.2.3
+  utility: ^1.0.3
+  dashbook: ^0.1.13
+  flame: ^1.15.0
+  flame_audio: ^2.1.8
+
+  # flame_forge2d: ^0.16.0+4
+  # flame_isolate: ^0.5.1
+  # flame_jenny: ^1.0.0
+  # flame_lottie: ^0.3.0+8
+  # flame_noise: ^0.2.0
+  # flame_spine: ^0.1.1+5
+  # flame_svg: ^1.9.0
+  # flame_tiled: ^1.18.4
+
+  google_fonts: ^4.0.4
+  jenny: ^1.2.1
+  meta: ^1.9.1
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+  
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/audio/bgm/home.mp3
+    - assets/audio/bgm/playing.mp3
+    - assets/audio/sfx/haha1.ogg
+    - assets/audio/sfx/haha2.ogg
+    - assets/audio/sfx/haha3.ogg
+    - assets/audio/sfx/haha4.ogg
+    - assets/audio/sfx/haha5.ogg
+    - assets/audio/sfx/ouch1.ogg
+    - assets/audio/sfx/ouch2.ogg
+    - assets/audio/sfx/ouch3.ogg
+    - assets/audio/sfx/ouch4.ogg
+    - assets/audio/sfx/ouch5.ogg
+    - assets/audio/sfx/ouch6.ogg
+    - assets/audio/sfx/ouch7.ogg
+    - assets/audio/sfx/ouch8.ogg
+    - assets/audio/sfx/ouch9.ogg
+    - assets/audio/sfx/ouch10.ogg
+    - assets/audio/sfx/ouch11.ogg
+    - assets/images/bg/backyard.png
+    - assets/images/bg/lose-splash.png
+    - assets/images/branding/title.png
+    - assets/images/flies/agile-fly-1.png
+    - assets/images/flies/agile-fly-2.png
+    - assets/images/flies/agile-fly-dead.png
+    - assets/images/flies/drooler-fly-1.png
+    - assets/images/flies/drooler-fly-2.png
+    - assets/images/flies/drooler-fly-dead.png
+    - assets/images/flies/house-fly-1.png
+    - assets/images/flies/house-fly-2.png
+    - assets/images/flies/house-fly-dead.png
+    - assets/images/flies/hungry-fly-1.png
+    - assets/images/flies/hungry-fly-2.png
+    - assets/images/flies/hungry-fly-dead.png
+    - assets/images/flies/macho-fly-1.png
+    - assets/images/flies/macho-fly-2.png
+    - assets/images/flies/macho-fly-dead.png
+    - assets/images/ui/callout.png
+    - assets/images/ui/dialog-credits.png
+    - assets/images/ui/dialog-help.png
+    - assets/images/ui/icon-credits.png
+    - assets/images/ui/icon-help.png
+    - assets/images/ui/icon-music-disabled.png
+    - assets/images/ui/icon-music-enabled.png
+    - assets/images/ui/icon-sound-disabled.png
+    - assets/images/ui/icon-sound-enabled.png
+    - assets/images/ui/start-button.png
+
